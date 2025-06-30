@@ -23,3 +23,4 @@
   * Developed a user interface using the Blynk website:
 
     * Created virtual pins to integrate with the planned code and user interaction.
+<img width="455" alt="BlynkInterface" src="https://github.com/user-attachments/assets/48ac3cdf-018d-42d8-8801-6ad65dbe08a3" />
