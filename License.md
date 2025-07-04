@@ -1,1 +1,1 @@
-fe
+You can find our official licenses in the "README.rd" file under the `main` branch!
