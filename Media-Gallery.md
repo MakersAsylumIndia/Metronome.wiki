@@ -1,1 +1,1 @@
-few
+You can find the photos for our project in the "Media" folder under the `main` branch!
